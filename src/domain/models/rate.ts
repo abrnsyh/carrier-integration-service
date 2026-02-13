@@ -7,7 +7,7 @@ export type RateRequest = {
   packages: Package[];
 
   // optional: user can request a specific service
-  serviceLevel?: string;
+  serviceLevel?: string | undefined;
 };
 
 export type Money = {
@@ -18,9 +18,9 @@ export type Money = {
 export type RateQuote = {
   carrier: string; // "UPS", "FEDEX", etc
   serviceCode: string;
-  serviceName?: string;
+  serviceName?: string | undefined;
 
   totalCharge: Money;
 
-  estimatedDelivery?: string;
+  estimatedDelivery?: string | undefined;
 };

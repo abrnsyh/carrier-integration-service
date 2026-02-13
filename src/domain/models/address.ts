@@ -1,13 +1,13 @@
 export type Address = {
-  name?: string;
-  company?: string;
-  phone?: string;
+  name?: string | undefined;
+  company?: string | undefined;
+  phone?: string | undefined;
 
   line1: string;
-  line2?: string;
+  line2?: string | undefined;
 
   city: string;
-  state?: string;
+  state?: string | undefined;
   postalCode: string;
-  countryCode: string; // ISO2 (US, ID, SG, etc)
+  countryCode: string;
 };
